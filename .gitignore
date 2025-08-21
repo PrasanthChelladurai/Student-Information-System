@@ -1,0 +1,5 @@
+
+# Ignore SQLite DB files
+*.db
+*.db-journal
+__pycache__/
